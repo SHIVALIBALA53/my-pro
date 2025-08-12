@@ -1,0 +1,387 @@
+/*header section start*/
+.logo{
+    width: 80px;
+    display: block;
+}
+.nav-item a{
+    font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #c96;
+}
+header{
+ background-image: url(images/antique-cafe-bg-01.jpg);
+ background-attachment: fixed;
+ background-size: cover;
+ background-repeat: no-repeat;
+ max-width: 100%;
+ padding-bottom: 200px;
+}
+.navbar button {
+    color: #c96;
+    background-color: #c96;
+    margin-top: 10px;
+}
+.navbar-nav{
+    gap: 20px;
+}
+.navbar-nav a:hover{
+    color: #fff;
+}
+
+.header h1{
+    font-family: Raleway, sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: 6%;
+    line-height: 140%;
+    color: #fff;
+   text-align: center;
+}
+.header p{
+    font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 120%;
+    color: #c96;
+   text-align: center;
+}
+.header-box{
+    display: block;
+    max-width: 500px;
+    padding: 20px 30px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, .4);
+    margin-top: 130px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.header-box2{
+     display: block;
+    max-width: 500px;
+    padding: 20px 30px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, .4);
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.header-box2 p{
+    font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 120%;
+    color: #fff;
+   text-align: left;
+}
+.header button{
+    display: block;
+    margin: auto;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, .4);
+    border: transparent;
+    border-radius: 10px;
+}
+.header button i{
+    font-size: 20px;
+    color: #c96;
+    margin-right: 4px;
+}
+.header button a{
+    font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 120%;
+    color: #c96;
+    text-decoration: none;
+}
+/*menu section start*/
+.menu{
+    background-image: url(images/antique-cafe-bg-02.jpg);
+    background-attachment: fixed;
+ background-size: cover;
+ background-repeat: no-repeat;
+ max-width: 100%;
+ padding: 180px 0px;
+}
+.menu h2{
+     font-family: Raleway, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 4%;
+    line-height: 140%;
+    color: #000000;
+    text-align: center;
+    padding: 10px 2px;
+    background-color: #fff;
+}
+.main-box{
+    display: block;
+    max-width: 300px;
+    margin: auto;
+    padding-top: 80px;
+}
+.main{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    padding: 30px;
+}
+.mainbox1 img{
+    display: block;
+    max-width: 100%;
+    border-radius: 20px;
+}
+.main>div{
+    flex-grow: 1;
+    flex-basis: 230px;
+
+}
+.mainbox1{
+     border-radius: 10px;
+    background-color: #544639;
+    padding: 30px;
+}
+.mainbox3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+.mainbox3 h6{
+    font-family: Raleway, sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 4%;
+    line-height: 140%;
+    color: #c96;
+    padding-top: 10px;
+    text-align: left;
+}
+.mainbox3 p{
+    font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 160%;
+    color: #fff;
+    text-align: left;
+}
+.mainbox2 img{
+    display: block;
+    max-width: 100%;
+}
+.mainbox2 h6{
+    font-family: Raleway, sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 4%;
+    line-height: 140%;
+    color: #c96;
+    padding-top: 10px;
+    text-align: right;
+}
+.mainbox2 p{
+     font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 160%;
+    color: #fff;
+    text-align: right;
+}
+.mainbox2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: right;
+    gap: 20px;
+    margin-top: 20px;
+}
+/*menu section close*/
+/*about setion start*/
+.about{
+ background-image: url(images/antique-cafe-bg-03.jpg);
+ background-attachment: fixed;
+ background-size: cover;
+ background-repeat: no-repeat;
+ max-width: 100%;
+ padding: 180px 0px; 
+}
+.myabout{
+    padding-top: 60px;
+     max-width: 550px;
+    display: block;
+    margin-left: auto;
+}
+.aboutbox{
+     background-color: rgba(255, 255, 255, .7);
+     padding: 30px;
+     border-radius: 20px;
+}
+.aboutbox h2{
+     font-family: Raleway, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 4%;
+    line-height: 140%;
+    color: #066;
+    padding-top: 10px;
+    text-align: left;
+}
+.aboutbox p{
+    font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 160%;
+    color: #000000;
+    text-align: left;
+}
+.myabout button{
+    display: block;
+    margin-top: 20px;
+    background-color: #066;
+    color: #fff;
+    border-radius: 10px;
+    border: transparent;
+    padding: 10px 20px;
+}
+.myabout button a{
+    color: #fff;
+    font-family: Raleway, sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 120%;
+    text-decoration: none;
+}
+.myabout button i{
+    font-size: 20px;
+    color: #fff;
+    margin-right: 10px;
+}
+/*anout section close*/
+/*footer section start*/
+footer{
+ background-image: url(images/antique-cafe-bg-04.jpg);
+ background-attachment: fixed;
+ background-size: cover;
+ background-repeat: no-repeat;
+ max-width: 100%;
+ padding: 180px 0px; 
+}
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+.footer>div{
+    flex-grow: 1;
+    flex-basis: 300px;
+}
+.footer-box1{
+    background-color: rgba(255, 255, 255, .7);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+}
+.footer-box2{
+    background-color: rgba(0, 0, 0, .7);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+}
+.footer .list{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer-box1 h2{
+      font-family: Raleway, sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 4%;
+    line-height: 140%;
+    color: #066;
+    text-align: left;
+}
+.footer-box1 p{
+     font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 160%;
+    color: #000000;
+    text-align: left;
+}
+.footer-box1 .list a{
+    text-decoration: none;
+    font-family: Raleway, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 4%;
+    line-height: 160%;
+    color: #000000;
+    text-align: left;
+}
+.footer-box1 span{
+    color: #066;
+}
+.footer-box1 button{
+    background-color: #066;
+    padding: 10px 20px;
+    max-width: 200px;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+}
+.footer-box1 button i{
+    font-size: 20px;
+    color: #fff;
+    margin-right: 10px;
+}
+.footer-box2 hr{
+    color: #c96;
+}
+.footer-box2 form input{
+    font-size: 18px;
+    background-color: transparent;
+    border: none;
+    padding: 10px;
+    display: block;
+    max-width: 100%;
+    color: #fff;
+}
+.footer-box2 form button{
+    background-color:transparent;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    color: #fff;
+}
+
+/*footer section close*/
+/*media section start*/
+@media screen and(max-width:745px){
+    .logo{
+        max-width: 100%;
+    }
+    .header-box{
+        max-width: 100%;
+    }
+    .footer-box2 form input{
+        max-width: 100%;
+    }
+}
+
+
+
+/*media section close*/
